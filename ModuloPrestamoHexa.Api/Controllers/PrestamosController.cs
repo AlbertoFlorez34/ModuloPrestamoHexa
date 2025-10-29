@@ -7,6 +7,8 @@ namespace ModuloPrestamoHexa.Api.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+
+
     public class PrestamosController : ControllerBase
     {
         private readonly CrearPrestamoHandler _crearPrestamoHandler;
@@ -26,6 +28,7 @@ namespace ModuloPrestamoHexa.Api.Controllers
         }
 
         [HttpPost]
+
         public async Task<IActionResult> Crear([FromBody] Prestamo nuevo)
         {
             var prestamo = await _crearPrestamoHandler.EjecutarAsync(nuevo);
